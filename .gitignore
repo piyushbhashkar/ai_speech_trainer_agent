@@ -1,0 +1,18 @@
+# Virtual environments
+ai_speech/
+ai_speech_trainer_agent/ai_speech/
+__pycache__/
+*.pyc
+*.pyo
+env/
+venv/
+
+# IDE
+.vscode/settings.json
+.DS_Store
+.idea/
+
+# OS/Logs
+Thumbs.db
+*.log
+.env
